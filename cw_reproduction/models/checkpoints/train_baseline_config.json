@@ -1,0 +1,25 @@
+{
+  "batch_size": 128,
+  "checkpoint": "cw_reproduction/models/checkpoints/mnist_cnn.pt",
+  "data_dir": "/Users/kevinle/Desktop/CW/cw_reproduction/data",
+  "dropout": 0.5,
+  "epochs": 1,
+  "history": [
+    {
+      "epoch": 0.0,
+      "test_acc": 0.979,
+      "test_loss": 0.07633164478745312,
+      "train_acc": 0.7982,
+      "train_loss": 0.6005277973055839
+    }
+  ],
+  "lr": 0.1,
+  "momentum": 0.9,
+  "optimizer": "SGD",
+  "seed": 0,
+  "versions": {
+    "cuda_available": false,
+    "cuda_version": null,
+    "torch": "2.10.0"
+  }
+}
